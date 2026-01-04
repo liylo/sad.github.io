@@ -1,6 +1,6 @@
 # Langflash
 
-This is the repository that contains source code for the [SAD website](https://sad.github.io).
+This is the repository that contains source code for the [SAD website](https://liylo.github.io/sad.github.io).
 
 <!-- If you find Langflash useful for your work please cite: -->
 <!-- ```
