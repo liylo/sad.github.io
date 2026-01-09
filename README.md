@@ -1,4 +1,4 @@
-# Langflash
+# SAD
 
 This is the repository that contains source code for the [SAD website](https://liylo.github.io/sad.github.io).
 
